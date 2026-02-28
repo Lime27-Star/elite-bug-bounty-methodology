@@ -1,0 +1,1 @@
+# elite-bug-bounty-methodology
